@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+<rect width="240" height="240" fill="#f4efe2"/>
+<rect x="28" y="52" width="84" height="128" fill="#fbf8ef" stroke="#26303a" stroke-width="8"/>
+<rect x="128" y="52" width="84" height="128" fill="#fbf8ef" stroke="#26303a" stroke-width="8"/>
+<rect x="58" y="176" width="24" height="8" fill="#f4efe2"/>
+<rect x="158" y="176" width="24" height="8" fill="#f4efe2"/>
+<polyline points="52,86 92,86 92,148 148,148 188,86" fill="none" stroke="#b3402e" stroke-width="3" stroke-dasharray="7 6"/>
+<circle cx="52" cy="86" r="13" fill="#fdf6e3" stroke="#26303a" stroke-width="3"/>
+<circle cx="92" cy="148" r="13" fill="#fdf6e3" stroke="#26303a" stroke-width="3"/>
+<circle cx="188" cy="86" r="13" fill="#b3402e" stroke="#26303a" stroke-width="3"/>
+<text x="52" y="92" text-anchor="middle" font-family="monospace" font-size="14" fill="#26303a">1</text>
+<text x="92" y="154" text-anchor="middle" font-family="monospace" font-size="14" fill="#26303a">2</text>
+<text x="188" y="92" text-anchor="middle" font-family="monospace" font-size="14" fill="#fdf6e3">3</text>
+<text x="120" y="222" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#26303a">898</text>
+</svg>
