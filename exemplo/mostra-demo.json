@@ -1,0 +1,161 @@
+{
+  "titulo": "Maré de Papel",
+  "curadoria": "Equipe ARA (fictícia)",
+  "data_referencia": "2026-12-16",
+  "visitantes_hora": 110,
+  "salas": [
+    {
+      "numero": 1,
+      "nome": "Origens",
+      "area_m2": 80,
+      "parede_util_m": 26
+    },
+    {
+      "numero": 2,
+      "nome": "Travessia",
+      "area_m2": 65,
+      "parede_util_m": 22
+    },
+    {
+      "numero": 3,
+      "nome": "Horizonte",
+      "area_m2": 90,
+      "parede_util_m": 30
+    }
+  ],
+  "obras": [
+    {
+      "id": "o01",
+      "titulo": "Primeira Maré",
+      "artista": "Lia Prado",
+      "ano": 2019,
+      "sala": 1,
+      "parede": "A",
+      "posicao": 1,
+      "largura_m": 1.8,
+      "tema": "origem"
+    },
+    {
+      "id": "o02",
+      "titulo": "Mapa de Sal",
+      "artista": "Rui Tavares",
+      "ano": 2020,
+      "sala": 1,
+      "parede": "A",
+      "posicao": 2,
+      "largura_m": 1.2,
+      "tema": "origem"
+    },
+    {
+      "id": "o03",
+      "titulo": "Rede de Papel",
+      "artista": "Ana Serra",
+      "ano": 2021,
+      "sala": 1,
+      "parede": "B",
+      "posicao": 1,
+      "largura_m": 2.4,
+      "tema": "trabalho"
+    },
+    {
+      "id": "o04",
+      "titulo": "Cais Vazio",
+      "artista": "João Maré",
+      "ano": 2018,
+      "sala": 1,
+      "parede": "B",
+      "posicao": 2,
+      "largura_m": 1.5,
+      "tema": "trabalho"
+    },
+    {
+      "id": "o05",
+      "titulo": "Travessia I",
+      "artista": "Lia Prado",
+      "ano": 2022,
+      "sala": 2,
+      "parede": "A",
+      "posicao": 1,
+      "largura_m": 2.0,
+      "tema": "viagem"
+    },
+    {
+      "id": "o06",
+      "titulo": "Vento de Proa",
+      "artista": "Marta Luz",
+      "ano": 2022,
+      "sala": 2,
+      "parede": "A",
+      "posicao": 2,
+      "largura_m": 1.4,
+      "tema": "viagem"
+    },
+    {
+      "id": "o07",
+      "titulo": "Diário de Bordo",
+      "artista": "Rui Tavares",
+      "ano": 2023,
+      "sala": 2,
+      "parede": "B",
+      "posicao": 1,
+      "largura_m": 0.9,
+      "tema": "memória",
+      "texto_parede": "Caderno aberto em fac-símile: cada página mistura rota, receita e saudade, mostrando que navegar também é escrever para quem ficou em terra firme."
+    },
+    {
+      "id": "o08",
+      "titulo": "Farol Apagado",
+      "artista": "Ana Serra",
+      "ano": 2023,
+      "sala": 2,
+      "parede": "B",
+      "posicao": 2,
+      "largura_m": 1.6,
+      "tema": "memória"
+    },
+    {
+      "id": "o09",
+      "titulo": "Horizonte Partido",
+      "artista": "João Maré",
+      "ano": 2024,
+      "sala": 3,
+      "parede": "A",
+      "posicao": 1,
+      "largura_m": 3.0,
+      "tema": "horizonte"
+    },
+    {
+      "id": "o10",
+      "titulo": "Maré Cheia",
+      "artista": "Marta Luz",
+      "ano": 2024,
+      "sala": 3,
+      "parede": "A",
+      "posicao": 2,
+      "largura_m": 2.2,
+      "tema": "horizonte"
+    },
+    {
+      "id": "o11",
+      "titulo": "Carta ao Futuro",
+      "artista": "Lia Prado",
+      "ano": 2025,
+      "sala": 3,
+      "parede": "B",
+      "posicao": 1,
+      "largura_m": 1.1,
+      "tema": "retorno"
+    },
+    {
+      "id": "o12",
+      "titulo": "Porto de Papel",
+      "artista": "Equipe ARA",
+      "ano": 2025,
+      "sala": 3,
+      "parede": "B",
+      "posicao": 2,
+      "largura_m": 2.6,
+      "tema": "retorno"
+    }
+  ]
+}
